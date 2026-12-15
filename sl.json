@@ -26,7 +26,7 @@
     "server_not_responding": "Strežnik ne odgovarja. Obrnite se na svojega skrbnika strežnika",
     "copy_right": "Avtorske pravice",
     "server_unreachable": "Napaka 502: Storitev ni dosegljiva - poskusite kasneje.",
-    "trust_device_and_ip": "Zaupajte tej napravi in IP-naslovu",
+    "trust_device_and_ip": "Zaupajte tej napravi ali IP-naslovu",
     "two_step_authentication": "Preverjanje pristnosti v dveh korakih",
     "type_otp": "Tukaj vnesite enkratno geslo (OTP)",
     "unsupported_version": "Strežnik je poslal neveljaven odziv. Obrnite se na svojega skrbnika strežnika",
@@ -41,10 +41,15 @@
     "auth_not_valid": "Za preverjanje pristnosti je potrebnih več korakov: prosimo, obrnite se na svojega skrbnika za več informacij",
     "error": {
         "something_went_wrong": "Nekaj je šlo narobe",
-        "loading_page": "Oprostite, pri nalaganju te strani je prišlo do napake.",
+        "loading_page": "Žal je pri nalaganju te strani prišlo do napake.",
         "contact_support": "Stopite v stik s podporo ali poskusite osvežiti stran"
     },
     "button": {
         "refresh_page": "OSVEŽI"
-    }
+    },
+    "two_factor_not_configured_title": "Dvostopenjsko preverjanje pristnosti (2FA) ni več nastavljeno",
+    "two_factor_not_configured_description": "V vašem računu ni nastavljenega aktivnega žetona OTP. Za prijavo v svoj račun se morate povezati iz zaupanja vrednega omrežja.",
+    "back_to_login": "NAZAJ NA PRIJAVO",
+    "otp_max_attempts": "Neveljavna koda OTP. Dosegli ste največje dovoljeno število poskusov.",
+    "otp_method_disabled": "Ta način preverjanja pristnosti z OTP je onemogočen. Za ponovno omogočanje se obrnite na skrbnika sistema."
 }
